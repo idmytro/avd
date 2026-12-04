@@ -1,0 +1,98 @@
+{
+  "checkpoint": "artifacts/vehicle-fastestv2.pt",
+  "epoch": 5,
+  "init": "coco",
+  "checkpoint_sha256": "40ebc37831c452898e5e5c0a30ba9ee41ae6fc2ee2434326ba9add4d3bfbc733",
+  "parameters": 237328,
+  "frames": {
+    "eval1": 62,
+    "eval2": 22
+  },
+  "confidence_threshold": 0.6563957929611206,
+  "match_iou": 0.5,
+  "diagonal_fov_deg": 80.0,
+  "reference_width_m": 1.8,
+  "results": {
+    "eval1": {
+      "duration_s": 30.6,
+      "bands": {
+        "0-200": {
+          "gt": 175,
+          "tp": 81,
+          "fp": 582,
+          "fn": 94,
+          "detection_rate": 0.46285714285714286,
+          "precision": 0.12217194570135746,
+          "false_alarms_per_min": 1141.1764705882351,
+          "ap50": 0.1356469250825662
+        },
+        "200-400": {
+          "gt": 0,
+          "tp": 0,
+          "fp": 43,
+          "fn": 0,
+          "detection_rate": null,
+          "precision": 0.0,
+          "false_alarms_per_min": 84.31372549019608,
+          "ap50": null
+        }
+      },
+      "gt_over_400m": 0,
+      "map50": 0.12822208734615584
+    },
+    "eval2": {
+      "duration_s": 10.76,
+      "bands": {
+        "0-200": {
+          "gt": 134,
+          "tp": 125,
+          "fp": 13,
+          "fn": 9,
+          "detection_rate": 0.9328358208955224,
+          "precision": 0.9057971014492754,
+          "false_alarms_per_min": 72.49070631970261,
+          "ap50": 0.9741838406092086
+        },
+        "200-400": {
+          "gt": 176,
+          "tp": 47,
+          "fp": 3,
+          "fn": 129,
+          "detection_rate": 0.26704545454545453,
+          "precision": 0.94,
+          "false_alarms_per_min": 16.728624535315987,
+          "ap50": 0.5281697105063193
+        }
+      },
+      "gt_over_400m": 105,
+      "map50": 0.7383218483422072
+    },
+    "combined": {
+      "duration_s": 41.36,
+      "bands": {
+        "0-200": {
+          "gt": 309,
+          "tp": 206,
+          "fp": 595,
+          "fn": 103,
+          "detection_rate": 0.6666666666666666,
+          "precision": 0.2571785268414482,
+          "false_alarms_per_min": 863.1528046421663,
+          "ap50": 0.2985235979429545
+        },
+        "200-400": {
+          "gt": 176,
+          "tp": 47,
+          "fp": 46,
+          "fn": 129,
+          "detection_rate": 0.26704545454545453,
+          "precision": 0.5053763440860215,
+          "false_alarms_per_min": 66.7311411992263,
+          "ap50": 0.2813963106777713
+        }
+      },
+      "gt_over_400m": 105,
+      "map50": 0.2597642353956756
+    }
+  }
+}

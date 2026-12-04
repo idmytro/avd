@@ -1,0 +1,7 @@
+videos
+dataset/
+
+.venv/
+weights/
+labels/yolo/
+__pycache__/
